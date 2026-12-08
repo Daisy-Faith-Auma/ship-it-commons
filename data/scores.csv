@@ -28,4 +28,4 @@ wo,CONCREE/Adia_TTS,text-to-speech (938M),1617,2026-11-27,2,1,2,2,2,1,2,1,1,0,14
 wo,M9and2M/whisper-small-wolof,automatic-speech-recognition (242M),961,2026-11-27,2,0,2,0,1,1,0,1,1,0,8,draft (card only),,,"No usage code on card"
 zu,McGill-NLP/AfriE5-Large-instruct,text embeddings (560M),789,2026-11-27,2,1,2,2,1,1,0,2,2,0,13,draft (card only),,,"Same model as Hausa row"
 zu,olaverse/PurpleMIST-Flash-1.0,text classification / decisions (7.9B),375,2026-11-27,2,2,2,2,2,1,2,1,2,2,18,draft (card only),,,"Same model as Igbo row"
-zu,stefan7/pocket_polyglot_mzansi_50M_6langs,language model, 6 South African languages (49M),206,2026-11-27,2,2,2,2,1,1,0,1,1,0,12,draft (card only),,,"Non-commercial licence; no limitations section"
+zu,stefan7/pocket_polyglot_mzansi_50M_6langs,language model for 6 South African languages (49M),206,2026-11-27,2,2,2,2,1,1,0,1,1,0,12,draft (card only),,,"Non-commercial licence; no limitations section"
